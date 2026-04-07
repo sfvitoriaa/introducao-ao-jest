@@ -7,5 +7,3 @@ function verificarCarteira(idade) {
 }
 
 module.exports = verificarCarteira;
-
-suruba
